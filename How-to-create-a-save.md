@@ -6,6 +6,9 @@
 ### A new save is created.
 ![image](https://user-images.githubusercontent.com/11752725/199132363-b3d46873-a6ec-48a6-a3a0-cfbd17712376.png)
 
+The action copies a save file from _<Root>:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\StarFlint_save_0.save_
+to _<Root>:\Users\<User>\Documents\StarFlintSaver\<GUID>.save_
+
 ### You can input a description
 ![image](https://user-images.githubusercontent.com/11752725/199132516-1b8f39ae-20a7-40f3-b554-3ebb0e721345.png)
 
