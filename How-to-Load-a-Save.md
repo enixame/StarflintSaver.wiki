@@ -1,6 +1,6 @@
 # Load a save
 
-### ## Click on Load save button to load a save.
+### Click on Load save button to load a save.
 
 ![image](https://user-images.githubusercontent.com/11752725/199134250-d6de792b-12e7-40bc-a89f-95b02117e13a.png)
 
