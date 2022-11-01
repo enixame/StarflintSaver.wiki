@@ -6,16 +6,16 @@
 ### A new save is created.
 ![image](https://user-images.githubusercontent.com/11752725/199132363-b3d46873-a6ec-48a6-a3a0-cfbd17712376.png)
 
-The action copies a save file from _<Disk>:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\StarFlint_save_0.save_
-to _<Disk>:\Users\<User>\Documents\StarFlintSaver\<GUID>.save_
+The action copies your current save of the game _:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\StarFlint_save_0.save_
+to _:\Users\<User>\Documents\StarFlintSaver\<GUID>.save_
 
 ### You can input a description
 ![image](https://user-images.githubusercontent.com/11752725/199132516-1b8f39ae-20a7-40f3-b554-3ebb0e721345.png)
 
-All you saves are created in this directory: _<Disk>:\Users\<User>\Documents\StarFlintSaver_
+All you saves are created in this directory: _:\Users\<User>\Documents\StarFlintSaver_
 
 For each actions you done a json file is created/updated. It contains all your data.
-_<Disk>:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\SaveFiles.json_
+_:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\SaveFiles.json_
 
 It contains all file names, dates of creation and descriptions.
 `[`
