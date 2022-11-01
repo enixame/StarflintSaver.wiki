@@ -14,7 +14,7 @@ to _<Disk>:\Users\<User>\Documents\StarFlintSaver\<GUID>.save_
 
 All you saves are created in this directory: _<Disk>:\Users\<User>\Documents\StarFlintSaver_
 
-For each actions you done a json file is created. It contains all your data.
+For each actions you done a json file is created/updated. It contains all your data.
 _<Disk>:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\SaveFiles.json_
 
 It contains all file names, date of creation and your description.
