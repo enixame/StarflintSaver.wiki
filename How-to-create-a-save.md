@@ -17,7 +17,7 @@ All you saves are created in this directory: _<Disk>:\Users\<User>\Documents\Sta
 For each actions you done a json file is created/updated. It contains all your data.
 _<Disk>:\Users\<User>\AppData\LocalLow\PANTANG Studio\StarFlint\SaveFiles.json_
 
-It contains all file names, date of creation and your description.
+It contains all file names, dates of creation and descriptions.
 `[`
   `{`
     `"FileName": "<Disk>:\\Users\\<User>\\Documents\\StarFlintSaver\\70ed86d3-6122-442e-bdca-4add55336805.save",`
